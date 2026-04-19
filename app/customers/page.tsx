@@ -1,0 +1,5 @@
+import { AxuloWorkspace } from "@/components/dashboard/axulo-workspace"
+
+export default function CustomersPage() {
+  return <AxuloWorkspace page="customers" />
+}
